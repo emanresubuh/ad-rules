@@ -8,30 +8,30 @@ https://raw.githubusercontent.com/emanresubuh/ad-rules/main/rule_srs/adblock_rul
 
 ## 最新构建报告
 
-## 📦 AdBlock Rules — 2026-12-04 10:37 CST
+## 📦 AdBlock Rules — 2026-12-05 17:55 CST
 
 ### 📊 本次统计
 
 | 项目 | 数量 |
 |---|---|
 | 订阅源数量 | 4 个 |
-| 订阅解析原始域名 | 265400 个 |
+| 订阅解析原始域名 | 276249 个 |
 | 自定义屏蔽追加 | 93 个 |
 | 白名单移除 | 2 个 |
-| 子域名去冗余前 | 265490 个 |
-| **最终规则数量** | **260338 个** |
-| SRS 文件大小 | 1994.6 KB |
+| 子域名去冗余前 | 276339 个 |
+| **最终规则数量** | **271115 个** |
+| SRS 文件大小 | 2065.3 KB |
 
 ### 📈 变化对比
 
-🔺 较上次增加 **225** 条
+🔺 较上次增加 **10777** 条
 
 ### 📥 订阅源明细
 
-  - `https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt` → 解析出 **223986** 个域名
+  - `https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt` → 解析出 **234846** 个域名
   - `https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt` → 解析出 **977** 个域名
-  - `https://anti-ad.net/adguard.txt` → 解析出 **99924** 个域名
-  - `https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/pro.txt?ref_type=heads` → 解析出 **223986** 个域名
+  - `https://anti-ad.net/adguard.txt` → 解析出 **100562** 个域名
+  - `https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/pro.txt?ref_type=heads` → 解析出 **234846** 个域名
 
 ### 🚀 使用方式
 
