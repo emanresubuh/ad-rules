@@ -1,6 +1,7 @@
 https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt
 https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
 https://anti-ad.net/adguard.txt
+https://bufanche.com/downloads/privacy-blocklist/domains-A.txt
 
 #hagezi镜像
 
