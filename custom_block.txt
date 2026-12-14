@@ -36,9 +36,6 @@ ort-newdev-stsdk.vivo.com.cn
 pnrt-newdev-stsdk.vivo.com.cn
 prt-newdev-stsdk.vivo.com.cn
 vcode-api.vivo.com.cn
-vcode-od.vivo.com.cn
-vcode-or.vivo.com.cn
-vcode-api-fnk.vivo.com.cn
 vmd.vivo.com.cn
 vmcs-lb.vivo.com.cn
 vmcs-register.vivo.com.cn
