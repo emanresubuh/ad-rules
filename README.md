@@ -8,7 +8,7 @@ https://raw.githubusercontent.com/emanresubuh/ad-rules/main/rule_srs/adblock_rul
 
 ## 最新构建报告
 
-## 📦 AdBlock Rules — 2026-12-14 08:25 CST
+## 📦 AdBlock Rules — 2026-12-14 08:36 CST
 
 ### 📊 本次统计
 
@@ -16,15 +16,15 @@ https://raw.githubusercontent.com/emanresubuh/ad-rules/main/rule_srs/adblock_rul
 |---|---|
 | 订阅源数量 | 4 个 |
 | 订阅解析原始域名 | 277293 个 |
-| 自定义屏蔽追加 | 92 个 |
+| 自定义屏蔽追加 | 89 个 |
 | 白名单移除 | 2 个 |
-| 子域名去冗余前 | 277382 个 |
-| **最终规则数量** | **272230 个** |
-| SRS 文件大小 | 2064.2 KB |
+| 子域名去冗余前 | 277379 个 |
+| **最终规则数量** | **272227 个** |
+| SRS 文件大小 | 2064.1 KB |
 
 ### 📈 变化对比
 
-🔺 较上次增加 **211** 条
+🔻 较上次减少 **3** 条
 
 ### 📥 订阅源明细
 
