@@ -20,7 +20,6 @@ typdm.tydevice.com
 xbext.com
 a.fxltsbl.com
 sysdesc.vivo.com.cn
-# sysupgrade.vivo.com.cn
 i1.go2yd.com
 imagestatic.kaixinkan.com.cn
 zhanstatic.vivo.com.cn
