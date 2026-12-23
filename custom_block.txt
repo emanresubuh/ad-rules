@@ -19,7 +19,7 @@ dm.wo.com.cn
 typdm.tydevice.com
 xbext.com
 a.fxltsbl.com
-sysdesc.vivo.com.cn
+# sysdesc.vivo.com.cn
 i1.go2yd.com
 imagestatic.kaixinkan.com.cn
 zhanstatic.vivo.com.cn
