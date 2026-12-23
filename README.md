@@ -8,7 +8,7 @@ https://raw.githubusercontent.com/emanresubuh/ad-rules/main/rule_srs/adblock_rul
 
 ## 最新构建报告
 
-## 📦 AdBlock Rules — 2026-12-23 10:45 CST
+## 📦 AdBlock Rules — 2026-12-23 15:58 CST
 
 ### 📊 本次统计
 
@@ -24,7 +24,7 @@ https://raw.githubusercontent.com/emanresubuh/ad-rules/main/rule_srs/adblock_rul
 
 ### 📈 变化对比
 
-🔻 较上次减少 **108** 条
+➡️ 与上次相比无变化
 
 ### 📥 订阅源明细
 
